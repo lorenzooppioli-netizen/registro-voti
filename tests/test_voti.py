@@ -45,7 +45,7 @@ def test_voto_valido_fuori():
     assert voto_valido(0) is False
     assert voto_valido(11) is False
 
-    def test_esito_promosso():
+def test_esito_promosso():
     assert esito([7, 8, 6]) == "Promosso"
 
 
